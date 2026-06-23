@@ -1,0 +1,9 @@
+# Dependencias de la implementación NATIVA (las 4 únicas del Capítulo 5).
+openai>=1.40.0
+boto3>=1.34.0
+google-api-python-client>=2.140.0
+google-auth>=2.33.0
+
+# Dependencias para la EVALUACIÓN estadística (no necesarias en producción).
+numpy>=1.26.0
+scipy>=1.11.0

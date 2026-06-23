@@ -1,0 +1,5 @@
+# Dependencias ADICIONALES para la variante de comparación con LangChain.
+# (Representan el sobrecoste de dependencias frente a la variante nativa.)
+langchain>=0.2.16
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
